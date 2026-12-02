@@ -756,4 +756,6 @@ RL算法可以分为基于模型的方法（Model-based）与免模型的方法�
 
 ### 6. Embodied Intelligence
 
+- [Botstest](https://botstest.com/)：机器人与具身智能资源导航，提供机器人型号资料、开发工具、数据集与学习路线。
+
 ---
